@@ -32,8 +32,8 @@ function registerPlayerHandlers(io, socket) {
     ack && ack({ ok: true, playerId: result.playerId, username: result.username, sessionStatus: session.phase });
   });
 
-  socket.on('player:answer', ({ sessionId, playerId, optionIds, answeredAt }, ack) => {
-    const result = recordAnswer(sessionId, playerId, optionIds, answeredAt || Date.now());
+  socket.on('player:answer', ({ sessionId, playerId, optionIds }, ack) => {
+    const result = recordAnswer(sessionId, playerId, optionIds, Date.now());
     if (!result) return ack && ack({ ok: false, error: 'Answer not recorded' });
 
     ack && ack({ ok: true, received: true });
