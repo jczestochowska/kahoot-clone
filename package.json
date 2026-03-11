@@ -1,0 +1,12 @@
+{
+  "name": "kahoot-clone",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd client && npm run build && cd ../server && node index.js",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  }
+}

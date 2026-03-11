@@ -1,0 +1,10 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+server/uploads/*
+!server/uploads/.gitkeep
+server/quiz.db
+server/quiz.db-shm
+server/quiz.db-wal
+client/dist/
+.env

@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white min-h-screen;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .answer-btn {
+    @apply flex items-center justify-center gap-3 rounded-xl p-4 text-white font-bold text-lg cursor-pointer transition-all duration-150 active:scale-95 select-none;
+    min-height: 80px;
+  }
+  .answer-btn:disabled {
+    @apply opacity-60 cursor-not-allowed active:scale-100;
+  }
+}
+
+/* Timer SVG animation */
+.timer-ring {
+  transform-origin: 50% 50%;
+  transform: rotate(-90deg);
+  transition: stroke-dashoffset 1s linear, stroke 0.5s;
+}
